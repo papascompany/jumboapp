@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">점보포토</string>
+    <string name="title_activity_main">점보포토</string>
+    <string name="package_name">kr.co.jumbo.app</string>
+    <string name="custom_url_scheme">kr.co.jumbo.app</string>
+</resources>

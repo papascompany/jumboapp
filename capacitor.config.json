@@ -1,0 +1,28 @@
+{
+  "appId": "kr.co.jumbo.app",
+  "appName": "점보포토",
+  "webDir": "www",
+  "server": {
+    "url": "https://m.jumbo.co.kr/",
+    "allowNavigation": [
+      "*.jumbo.co.kr",
+      "jumbo.co.kr"
+    ]
+  },
+  "android": {
+    "appendUserAgent": "JumboApp/1.0 (Android)",
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "ios": {
+    "appendUserAgent": "JumboApp/1.0 (iOS)",
+    "contentInset": "automatic",
+    "scrollEnabled": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 0
+    }
+  }
+}
