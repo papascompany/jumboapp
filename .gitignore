@@ -26,3 +26,11 @@ ios/App/App.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
 ios/App/DerivedData/
 ios/App/build/
 ios/capacitor-cordova-ios-plugins/
+
+# 로컬 전용 Claude 지침 (커밋 금지)
+CLAUDE.local.md
+
+# 서명 키·서명 설정(공개 저장소 — 위치와 무관하게 차단)
+*.keystore
+*.jks
+**/keystore.properties
